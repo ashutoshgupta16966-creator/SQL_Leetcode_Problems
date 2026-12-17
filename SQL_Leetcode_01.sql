@@ -12,9 +12,9 @@ recyclable is an ENUM (category) of types ('Y', 'N') where 'Y' means this produc
 Write a solution to find the ids of products that are both low fat and recyclable.
 Return the result table in any order.
 */
--- CREATE DATABASE merasql;
+-CREATE DATABASE merasql;
  USE merasql;
- /*
+ 
  CREATE TABLE PRODUCTS (
 product_id int  ,
 low_fats enum('Y','N'),
@@ -26,6 +26,6 @@ INSERT INTO PRODUCTS VALUES
 ('2',  'N', 'Y'),
 ('3',  'Y', 'Y'),
 ('4',  'N', 'N');
-*/
+
  SELECT product_id FROM PRODUCTS where low_fats = 'Y' and recyclable = 'Y'; 
 
